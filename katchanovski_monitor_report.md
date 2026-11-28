@@ -4077,3 +4077,32 @@
 
 ---
 
+## [2026-11-28] Monitor Run - 16:36
+*A:5 | B:14 | HP:1 | NN:0 | A-ap:1 | B-ap:0 | Overlap:0*
+
+### Tracked Metrics
+| Net | Metric | Current | Baseline | Δ |
+|-----|--------|---------|----------|---|
+| A | Springer book access count | 570k | 248k (March 31, 2026) | +1,000 |
+| A | GoFundMe donor count | 365 | 325+ contributors | - |
+| B | Academic citations (Semantic Scholar) | 4 | 1 citation (May 2026 - first academic citation tracked) | - |
+| B | Aslund Bluesky followers (B-network non-X reach) | 35512 | 32k followers (April 1, 2026) - B-network non-X reach proxy | +7 |
+
+### 24h Growth
+| Metric | Previous | Current | Δ | Δ% |
+|--------|----------|---------|---|-----|
+| Springer book access count | 569,000 | 570,000 | +1,000 | +0.2% |
+| GoFundMe donor count | 365 | 365 | +0 | +0.0% |
+| Academic citations (Semantic Scholar) | 4 | 4 | +0 | +0.0% |
+| Aslund Bluesky followers (B-network non-X reach) | 35,505 | 35,512 | +7 | +0.0% |
+
+### ⚠️ High-Priority Events
+- **[appearances]** An Elon Musk-supported apology for Russia's war on Ukraine | Ukrainska Pravda - Українська правда  *(triggers: )*
+
+### 🎙 New Podcast / Joint Appearances
+| Reach tier | Node | Cluster | Confirmed | Title |
+|------------|------|---------|-----------|-------|
+| ⚡⚡⚡ TIER-1 MEGA | Musk | principal | ~ | [An Elon Musk-supported apology for Russia's war on Ukraine |](https://news.google.com/rss/articles/CBMiakFVX3lxTE1SbDZQdlNiRnlEeTJxcHQ5OEZIYjdUcHVTZDJfNjRsR2dRY1lQcndZNlpjd2lNdnh3Y2hTQ1puckp0OUNyMHNKb3NpTjhoN29KeV9HVWVxZFlTNXZjV1BQbXFNclJCSFAyOEE?oc=5) |
+
+---
+
