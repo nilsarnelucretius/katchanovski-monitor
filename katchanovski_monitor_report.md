@@ -4169,3 +4169,24 @@
 
 ---
 
+## [2026-12-03] Monitor Run - 09:46
+*A:7 | B:14 | HP:0 | NN:0 | A-ap:0 | B-ap:0 | Overlap:0*
+
+### Tracked Metrics
+| Net | Metric | Current | Baseline | Δ |
+|-----|--------|---------|----------|---|
+| A | Springer book access count | 576k | 248k (March 31, 2026) | +1,000 |
+| A | GoFundMe donor count | 365 | 325+ contributors | - |
+| B | Academic citations (Semantic Scholar) | 4 | 1 citation (May 2026 - first academic citation tracked) | - |
+| B | Aslund Bluesky followers (B-network non-X reach) | 35534 | 32k followers (April 1, 2026) - B-network non-X reach proxy | +1 |
+
+### 24h Growth
+| Metric | Previous | Current | Δ | Δ% |
+|--------|----------|---------|---|-----|
+| Springer book access count | 575,000 | 576,000 | +1,000 | +0.2% |
+| GoFundMe donor count | 365 | 365 | +0 | +0.0% |
+| Academic citations (Semantic Scholar) | 4 | 4 | +0 | +0.0% |
+| Aslund Bluesky followers (B-network non-X reach) | 35,533 | 35,534 | +1 | +0.0% |
+
+---
+
