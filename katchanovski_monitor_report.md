@@ -4368,3 +4368,29 @@
 
 ---
 
+## [2026-12-12] Monitor Run - 23:40
+*A:5 | B:14 | HP:0 | NN:1 | A-ap:0 | B-ap:0 | Overlap:0*
+
+### Tracked Metrics
+| Net | Metric | Current | Baseline | Δ |
+|-----|--------|---------|----------|---|
+| A | Springer book access count | 588k | 248k (March 31, 2026) | +1,000 |
+| A | GoFundMe donor count | 365 | 325+ contributors | - |
+| B | Academic citations (Semantic Scholar) | 4 | 1 citation (May 2026 - first academic citation tracked) | - |
+| B | Aslund Bluesky followers (B-network non-X reach) | 35586 | 32k followers (April 1, 2026) - B-network non-X reach proxy | +4 |
+
+### 24h Growth
+| Metric | Previous | Current | Δ | Δ% |
+|--------|----------|---------|---|-----|
+| Springer book access count | 587,000 | 588,000 | +1,000 | +0.2% |
+| GoFundMe donor count | 365 | 365 | +0 | +0.0% |
+| Academic citations (Semantic Scholar) | 4 | 4 | +0 | +0.0% |
+| Aslund Bluesky followers (B-network non-X reach) | 35,582 | 35,586 | +4 | +0.0% |
+
+### ⚡ Potential New Nodes
+*Emerging actors detected by new-node indicator patterns:*
+- [President] Le Pen: French President must speak French - Baltic News Network
+  https://news.google.com/rss/articles/CBMiggFBVV95cUxQMDQ2ZEFBbTlCTXp4QkttTWU5a0NBZXZkbjU5X1lIVzZTWGR
+
+---
+
