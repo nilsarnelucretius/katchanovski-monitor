@@ -4415,3 +4415,29 @@
 
 ---
 
+## [2026-12-15] Monitor Run - 04:26
+*A:5 | B:14 | HP:0 | NN:0 | A-ap:1 | B-ap:0 | Overlap:0*
+
+### Tracked Metrics
+| Net | Metric | Current | Baseline | Δ |
+|-----|--------|---------|----------|---|
+| A | Springer book access count | 590k | 248k (March 31, 2026) | +1,000 |
+| A | GoFundMe donor count | 365 | 325+ contributors | - |
+| B | Academic citations (Semantic Scholar) | 4 | 1 citation (May 2026 - first academic citation tracked) | - |
+| B | Aslund Bluesky followers (B-network non-X reach) | 35599 | 32k followers (April 1, 2026) - B-network non-X reach proxy | +6 |
+
+### 24h Growth
+| Metric | Previous | Current | Δ | Δ% |
+|--------|----------|---------|---|-----|
+| Springer book access count | 589,000 | 590,000 | +1,000 | +0.2% |
+| GoFundMe donor count | 365 | 365 | +0 | +0.0% |
+| Academic citations (Semantic Scholar) | 4 | 4 | +0 | +0.0% |
+| Aslund Bluesky followers (B-network non-X reach) | 35,593 | 35,599 | +6 | +0.0% |
+
+### 🎙 New Podcast / Joint Appearances
+| Reach tier | Node | Cluster | Confirmed | Title |
+|------------|------|---------|-----------|-------|
+| ⚡ TIER-3 MID | Diesen | G_hybrid_NO | ~ | [Norway's Glenn Diesen resigns and says he will leave as Euro](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcFlFak1ObmxvQjYteTY3cW4wa0dDRWZ2VnB2SzhKNkVmVXFTaDdvQlVwODRrTnMtbUVJNDdrbDRUWXYyc0YyWnEwcFB5WHY5alNxYnZWTlRKbkV4OXQyRVhoT3dnb1h0WnJka0Y4LUNoM0U1NENGa2N2N3ZxYThrODlVM3piOXoyRG15N2k0dkdWR1poZHFCaHYyM3ZXWDZMS09DdXA0aFRHS0ZmUnhrYkpQNENRSk4tRkY3QWIzSk1NRno0Y2VpTg?oc=5) |
+
+---
+
