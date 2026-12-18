@@ -4504,3 +4504,30 @@
 
 ---
 
+## [2026-12-18] Monitor Run - 14:39
+*A:6 | B:14 | HP:1 | NN:0 | A-ap:0 | B-ap:0 | Overlap:1*
+
+### Tracked Metrics
+| Net | Metric | Current | Baseline | Δ |
+|-----|--------|---------|----------|---|
+| A | Springer book access count | 594k | 248k (March 31, 2026) | +1,000 |
+| A | GoFundMe donor count | 365 | 325+ contributors | - |
+| B | Academic citations (Semantic Scholar) | 4 | 1 citation (May 2026 - first academic citation tracked) | - |
+| B | Aslund Bluesky followers (B-network non-X reach) | 35622 | 32k followers (April 1, 2026) - B-network non-X reach proxy | +11 |
+
+### 24h Growth
+| Metric | Previous | Current | Δ | Δ% |
+|--------|----------|---------|---|-----|
+| Springer book access count | 593,000 | 594,000 | +1,000 | +0.2% |
+| GoFundMe donor count | 365 | 365 | +0 | +0.0% |
+| Academic citations (Semantic Scholar) | 4 | 4 | +0 | +0.0% |
+| Aslund Bluesky followers (B-network non-X reach) | 35,611 | 35,622 | +11 | +0.0% |
+
+### ⚠️ High-Priority Events
+- **[overlap]** „Kann man mit Putin überhaupt verhandeln?“: Streit zwischen Ronzheimer und Varwick bei Lanz - ZDFheute  *(triggers: )*
+
+### 🔗 Cross-Pollination Signals
+- [TV_APPEARANCE] ⚠️ A:[Varwick] ↔ B:[] - „Kann man mit Putin überhaupt verhandeln?“: Streit zwischen Ronzheimer
+
+---
+
